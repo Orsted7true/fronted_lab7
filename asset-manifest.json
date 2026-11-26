@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/fronted_lab7/static/css/main.6d1df51d.css",
+    "main.js": "/fronted_lab7/static/js/main.a2b73d96.js",
+    "index.html": "/fronted_lab7/index.html",
+    "main.6d1df51d.css.map": "/fronted_lab7/static/css/main.6d1df51d.css.map",
+    "main.a2b73d96.js.map": "/fronted_lab7/static/js/main.a2b73d96.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6d1df51d.css",
+    "static/js/main.a2b73d96.js"
+  ]
+}
