@@ -1,0 +1,50 @@
+#birth, .education {
+    cursor: pointer;
+}
+
+.blue {
+    background-color: blue;
+    color: white;
+}
+
+.green {
+    background-color: lime;
+    color: black;
+}
+
+#images a {
+    display: block;
+    margin-bottom: 8px;
+}
+
+#images img {
+    max-width: 100%;
+}
+
+hr {
+    margin-top: 25px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 650px;
+}
+
+.goods-card {
+    width: 180px;
+    padding: 8px;
+    border: 1px solid #bbb;
+    text-align: center;
+}
+
+.goods-card img {
+    width: 180px;
+    height: 140px;
+    object-fit: contain;
+}
+
+.credits {
+    font-size: 12px;
+}
